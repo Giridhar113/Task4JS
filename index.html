@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mood Changer</title>
+    <style>
+      body {
+        background-color: white;
+        font-family: sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .button-container {
+        display: flex;
+        gap: 10px;
+      }
+
+      button {
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+
+      #happy {
+        background-color: yellow;
+      }
+      #sad {
+        background-color: blue;
+        color: white;
+      }
+      #angry {
+        background-color: red;
+        color: white;
+      }
+      #relaxed {
+        background-color: green;
+        color: white;
+      }
+
+      #display-text {
+        margin-top: 30px;
+        font-size: 20px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Choose your mood</h1>
+
+    <div class="button-container">
+      <button id="happy">Happy</button>
+      <button id="sad">Sad</button>
+      <button id="angry">Angry</button>
+      <button id="relaxed">Relaxed</button>
+    </div>
+
+    <p id="display-text"></p>
+
+    <script>
+      const body = document.body;
+      const text = document.getElementById('display-text');
+
+      document.getElementById('happy').onclick = function() {
+          body.style.backgroundColor = 'yellow';
+          body.style.color = 'black';
+          text.innerText = 'Yay! Keep smiling 😊';
+      };
+
+      document.getElementById('sad').onclick = function() {
+          body.style.backgroundColor = 'blue';
+          body.style.color = 'white';
+          text.innerText = "It's okay to feel sad sometimes.., come back soon 😢";
+      };
+
+      document.getElementById('angry').onclick = function(){
+          body.style.backgroundColor = 'red';
+          body.style.color = 'white';
+          text.innerText = "Calm down, don't be angry 😡";
+
+      };
+      document.getElementById('relaxed').onclick = function(){
+          body.style.backgroundColor = 'green';
+          body.style.color = 'white';
+          text.innerText = "Stay calm and relaxed 🧘‍♀️";
+      }
+    </script>
+  </body>
+</html>
